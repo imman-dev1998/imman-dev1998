@@ -60,5 +60,24 @@ PostgreSQL, RAG, and workflow automation.
 
 ## 📫 Connect With Me
 
-- LinkedIn: Add your LinkedIn profile link
-- Email: Add your professional email
+- LinkedIn: https://www.linkedin.com/in/immanuel-cristobal-b95bb51b6/
+- Email: imman.dev1998@gmail.com
+
+
+## 🛠️ Tech Stack
+
+https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white
+
+https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white
+
+https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white
+
+https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white
+
+https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white
+
+
+
+
+
+
