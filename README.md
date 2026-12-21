@@ -55,9 +55,6 @@ AI Agents • RAG • Vector Search • LangGraph
 Backend-focused AI support system using FastAPI,
 PostgreSQL, RAG, and workflow automation.
 
-### 💧 Water Billing Management System
-A billing management application with customer
-management, meter readings, payments, and reporting.
 
 ---
 
