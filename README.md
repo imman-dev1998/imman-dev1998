@@ -27,7 +27,11 @@ AI Application Engineering.
 
 ## 🛠️ Tech Stack
 
-<img width="790" height="571" alt="image" src="https://github.com/user-attachments/assets/5fcec32f-e783-4ba7-b0f0-52e0a6f3f68b" />
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 
 ### Programming Languages
 Python • C# • TypeScript • JavaScript • SQL
